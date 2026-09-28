@@ -1,1 +1,1 @@
-costom footer para wiki 
+custom footer para wiki 
